@@ -1,0 +1,7 @@
+var = int(input("ingrese un valor: "))
+var2 = int(input("ingrese el segundo valor: "))
+print("la respuesta es:", var + var2)
+print("la respuesta es:", var - var2)
+print("la respuesta es:", var ** var2)
+print("la respuesta es:", var * var2)
+print("la respuesta es:", var / var2)
